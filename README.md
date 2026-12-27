@@ -3,7 +3,7 @@
 
 ### See Every Word. Hear Beyond Sound.
 
-**VocaVision** is an AI-powered audio-visual speech recognition application designed to make spoken communication more accessible, particularly for deaf and hard-of-hearing individuals.
+**VocaVision** is an AI-powered audio-visual speech recognition application designed to make spoken communication more accessible, particularly for deaf and hard-of-hearing individuals.  
 
 It combines audio signals and visual lip movements to recognise speech and generate captions. By leveraging pretrained Auto-AVSR models, the application provides three recognition modes: audio-only, video-only, and audio-visual recognition.
 
