@@ -312,4 +312,3 @@ VocaVision is an academic project developed for learning, experimentation, and a
 **VocaVision — Every voice deserves to be understood.**
 =======
 AI-powered audio-visual speech recognition for accessible communication.
->>>>>>> 5d6823c07d54792c6452226ce38167d246e5776d
