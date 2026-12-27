@@ -1,0 +1,1 @@
+Open `VocaVision_Colab.ipynb` in Google Colab. Run every cell in order. Select a GPU runtime if available.
