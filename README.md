@@ -1,5 +1,5 @@
 # VocaVision
-<<<<<<< HEAD
+
 
 ### See Every Word. Hear Beyond Sound.
 
